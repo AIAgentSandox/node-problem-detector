@@ -21,7 +21,7 @@ There are a few steps that should be taken prior to creating the actual release 
 
 2. Based on the changes to be included in the release, determine what the next release number should be. We strive to follow [SemVer](https://semver.org/) as much as possible.
 
-3. Update [CHANGELOG](https://github.com/kubernetes/node-problem-detector/blob/master/CHANGELOG.md) with all significant changes.
+3. From the changes collected in step 1, draft the Highlights of the release note: the significant changes someone viewing the release should know about (see [Create the release note](#create-the-release-note)).
 
 ## Create release
 
@@ -76,7 +76,7 @@ Go to https://github.com/kubernetes/node-problem-detector/releases, draft a new 
 
 1. For convenience, add a link to easily view the changes since the last release (e.g. [https://github.com/kubernetes/node-problem-detector/compare/v1.35.0...v1.36.0](https://github.com/kubernetes/node-problem-detector/compare/v1.35.0...v1.36.0)).
 
-2. There is no need to duplicate everything from the CHANGELOG, but include the most significant things so someone just viewing the release entry will have an idea of what it includes.
+2. There is no need to duplicate everything from the compare link or the generated "What's Changed" list, but include the most significant things as Highlights so someone just viewing the release entry will have an idea of what it includes.
 
 3. Provide a link to the new image release (e.g. `Image: registry.k8s.io/node-problem-detector/node-problem-detector:v1.36.0`)
 
